@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <RootNamespace>FireBooster</RootNamespace>
+    <AssemblyName>FireBooster</AssemblyName>
+    <StartupObject>FireBooster.Program</StartupObject>
+    <MyType>WindowsFormsWithCustomSubMain</MyType>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionInfer>On</OptionInfer>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <Product>Fire Booster</Product>
+    <Authors>FGSeRaser</Authors>
+    <Company>FGSeRaser</Company>
+    <Copyright>© 2026 FGSeRaser – github.com/FGSeRaser</Copyright>
+    <Description>Debloat, Werbeblock und Speed-Boost für Amazon-Fire-Tablets</Description>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Import Include="System.Drawing" />
+    <Import Include="System.Windows.Forms" />
+  </ItemGroup>
+
+</Project>
